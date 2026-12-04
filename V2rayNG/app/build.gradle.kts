@@ -137,15 +137,7 @@ android {
         localeFilters += listOf(
             "en",
             "zh-rCN",
-            "zh-rTW",
-            "vi",
-            "ru",
-            "fa",
-            "ar",
-            "az",
-            "bn",
-            "bqi-rIR",
-            "pt-rBR"
+            "zh-rTW"
         )
     }
 
