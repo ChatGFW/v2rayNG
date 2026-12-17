@@ -11,17 +11,7 @@ enum class Language(
     AUTO("auto", "", "auto"),
     ENGLISH("en", "en", "English"),
     CHINA("zh-rCN", "zh-CN", "中文简体"),
-    TRADITIONAL_CHINESE("zh-rTW", "zh-TW", "中文繁體"),
-    VIETNAMESE("vi", "vi", "Tiếng Việt"),
-    RUSSIAN("ru", "ru", "Русский"),
-    PERSIAN("fa", "fa", "فارسی"),
-    ARABIC("ar", "ar", "عربي"),
-    AZERBAIJANI("az", "az", "Azərbaycanca"),
-    BANGLA("bn", "bn", "বাংলা"),
-    BAKHTIARI("bqi-rIR", "bqi-IR", "لۊری بختیاری"),
-    PORTUGUESE_BR("pt-rBR", "pt-BR", "Português (Brasil)"),
-    PORTUGUESE_PT("pt-rPT", "pt-PT", "Português (Portugal)"),
-    PASHTO("ps", "ps", "پښتو");
+    TRADITIONAL_CHINESE("zh-rTW", "zh-TW", "中文繁體");
 
     val locale: Locale?
         get() = languageTag.takeIf { it.isNotEmpty() }?.let(Locale::forLanguageTag)
